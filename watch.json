@@ -1,0 +1,20 @@
+{
+  "install": {
+    "include": [
+      "^package\\.json$",
+      "^\\.env$"
+    ]
+  },
+  "restart": {
+    "exclude": [
+      "^database\\.sqlite$",
+      "^uploads/.*",
+      "^\\.data/.*"
+    ],
+    "include": [
+      "\\.js$",
+      "\\.json$"
+    ]
+  },
+  "throttle": 3000
+}
